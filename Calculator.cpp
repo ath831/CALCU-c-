@@ -43,6 +43,4 @@ cin >> Num2;
 		default:
 			cout << "INVALID CHOICE";
 	}
-//wala pa looping guyss sorry daddy Jv :<
-
 }
